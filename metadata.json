@@ -1,0 +1,6 @@
+{
+  "name": "Smart Door Alert",
+  "description": "Interactive ESP32 Smart Door Alert hardware simulator, wiring reference, Arduino C++ code companion, and BSCS viva preparation workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
